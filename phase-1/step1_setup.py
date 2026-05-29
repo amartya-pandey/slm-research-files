@@ -10,7 +10,7 @@ from transformers import AutoTokenizer, AutoModelForCausalLM
 from huggingface_hub import snapshot_download
 
 # ── Configuration ──────────────────────────────────────────────────────────────
-MODEL_ID   = "roneneldan/TinyStories-1Layer"
+MODEL_ID   = "roneneldan/TinyStories-1Layer-21M"
 CACHE_DIR  = "./model_cache"
 OUTPUT_DIR = "./outputs"
 
